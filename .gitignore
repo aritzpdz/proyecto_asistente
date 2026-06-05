@@ -1,0 +1,25 @@
+# Dependencias de Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+# Archivos de entorno (claves secretas)
+.env
+.env.local
+.env.production
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+# Archivos de editor (VSCode)
+.vscode/
+*.swp
+*.swo
+# Builds y compilación
+dist/
+build/
+*.log
+# Bases de datos locales
+*.db
+*.sqlite
+# Archivos temporales
+*.tmp
+*.temp
