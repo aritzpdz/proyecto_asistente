@@ -16,6 +16,11 @@
     // "types": ["node"],
     // and npm install -D @types/node
 
+    // TypeORM requiere decoradores para definir entidades
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "useDefineForClassFields": false,
+
     // Other Outputs
     "sourceMap": true,
     "declaration": true,
@@ -40,6 +45,6 @@
     "isolatedModules": true,
     "noUncheckedSideEffectImports": true,
     "moduleDetection": "force",
-    "skipLibCheck": true,
+    "skipLibCheck": true
   }
 }
